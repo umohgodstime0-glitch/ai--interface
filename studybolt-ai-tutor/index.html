@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBolt AI Tutor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="h-screen flex">
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar w-64 h-full fixed z-10 transform -translate-x-full transition-transform duration-300">
+        <div class="p-4">
+            <div class="flex justify-between items-center mb-6">
+                <h1 class="text-2xl font-bold neon-glow">StudyBolt</h1>
+                <button id="sidebar-close" class="p-2 bg-gray-600 rounded-lg hover:bg-gray-700 transition-colors" title="Close Sidebar">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="flex items-center justify-between mb-2">
+                <button id="nav-up" class="p-1 bg-gray-600 rounded hover:bg-gray-700 transition-colors" title="Scroll Up">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+                    </svg>
+                </button>
+                <span class="text-xs text-gray-400">Navigate</span>
+                <button id="nav-down" class="p-1 bg-gray-600 rounded hover:bg-gray-700 transition-colors" title="Scroll Down">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            <nav id="nav-menu" class="space-y-2 max-h-80 overflow-hidden">
+                <a href="#" data-page="ai-chat" class="block p-3 rounded-lg">AI Chat Interface</a>
+                <a href="#" data-page="voice-training" class="block p-3 rounded-lg">Voice Recognition Training</a>
+                <a href="#" data-page="personality" class="block p-3 rounded-lg">Personality Selector</a>
+                <a href="#" data-page="translation" class="block p-3 rounded-lg">Translation</a>
+                <a href="#" data-page="question-answer" class="block p-3 rounded-lg">Question Answer</a>
+                <a href="3d-demo.html" data-page="3d-demo.html" class="block p-3 rounded-lg">3D Demonstration</a>
+                <a href="#" data-page="homework-help" class="block p-3 rounded-lg">Homework Help</a>
+                <a href="#" data-page="memory-game" class="block p-3 rounded-lg">Memory Game</a>
+                <a href="#" data-page="lesson-recap" class="block p-3 rounded-lg">Lesson Recap</a>
+                <a href="#" data-page="reflection" class="block p-3 rounded-lg">End-of-Day Reflection</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex-1 content p-6 overflow-auto">
+        <button id="sidebar-toggle" class="mb-4 p-2 bg-blue-500 rounded-lg neon-glow" title="Open Sidebar">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+        </button>
+        <div id="main-content" class="max-w-4xl mx-auto">
+            <!-- Content will be loaded here -->
+        </div>
+    </div>
+
+    <script src="src/script.js"></script>
+    <script src="src/components/ChatMessage.js" type="module"></script>
+    <script src="src/components/VoiceRecorder.js" type="module"></script>
+    <script src="src/components/PersonalitySelector.js" type="module"></script>
+    <script src="src/components/TranslationBox.js" type="module"></script>
+    <script src="src/components/EmotionDetector.js" type="module"></script>
+    <script src="src/components/FlashCard.js" type="module"></script>
+    <script src="src/pages/ai-chat.js" type="module"></script>
+    <script src="src/pages/voice-training.js" type="module"></script>
+    <script src="src/pages/personality.js" type="module"></script>
+    <script src="src/pages/translation.js" type="module"></script>
+    <script src="src/pages/question-answer.js" type="module"></script>
+    <script src="src/pages/3d-model.js" type="module"></script>
+    <script src="src/pages/homework-help.js" type="module"></script>
+    <script src="src/pages/memory-game.js" type="module"></script>
+    <script src="src/pages/lesson-recap.js" type="module"></script>
+    <script src="src/pages/reflection.js" type="module"></script>
+</body>
+</html>

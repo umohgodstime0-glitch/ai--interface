@@ -1,0 +1,16 @@
+{
+  "name": "studybolt-ai-tutor",
+  "version": "1.0.0",
+  "description": "A futuristic AI Tutor & Interaction System",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . --port 3000"
+  },
+  "keywords": ["education", "ai", "tutor", "web-app"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
